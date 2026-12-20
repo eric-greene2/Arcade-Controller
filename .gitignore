@@ -1,0 +1,8 @@
+# Windows system files
+desktop.ini
+Thumbs.db
+$RECYCLE.BIN/
+
+# Python
+__pycache__/
+*.pyc
